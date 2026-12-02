@@ -12,6 +12,16 @@ git clone https://github.com/vishant-art/verify-before-claim ~/.claude/skills/ve
 
 Start a new Claude Code session and the skill loads. To use it in one project only, clone it into that project's `.claude/skills/` folder.
 
+## Needs
+
+Nothing to install.
+
+## First run
+
+At the end of any task, say to Claude: "Before you tell me it's done, run verify-before-claim on your report."
+
+You should see the question restated, a table of each claim with its evidence and a status (Verified, Partly checked, Not checked, Unknown), and a rewritten report with the unchecked items listed separately.
+
 ## Inside
 
 - `SKILL.md`: the method and the rules, with the reason for each.
